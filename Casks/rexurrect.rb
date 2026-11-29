@@ -7,15 +7,15 @@ cask "rexurrect" do
     end
   end
 
-  version "0.3.8"
+  version "0.3.9"
 
   on_macos do
     on_arm do
-      sha256 "2c81e856ec230b819a5c621af516c759832da803e399f3cd8bbb55a4b82358fc"
+      sha256 "222bd342894ce89d61ab5c72488e4ed828008906056208e15481a8dc2bdf8871"
       url "https://github.com/blacktop/rexurrect/releases/download/v#{version}/rexurrect_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0a9effff9f801b6ac351cc66cc4e6a68b412a04199216830f4d801cfe60297ea"
+      sha256 "70fb8863dcee2323e6d0dbf29df16220fc73b2e98b5df361f83ae08c0631975c"
       url "https://github.com/blacktop/rexurrect/releases/download/v#{version}/rexurrect_#{version}_darwin_amd64.tar.gz"
     end
   end
