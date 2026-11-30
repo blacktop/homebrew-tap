@@ -5,15 +5,15 @@
 class Ipswd < Formula
   desc "ipsw - Daemon"
   homepage "https://github.com/blacktop/ipsw"
-  version "3.1.754"
+  version "3.1.756"
   license "MIT"
 
   depends_on "libusb" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipswd_3.1.754_macOS_x86_64.tar.gz"
-      sha256 "87af72bdbd1ffcfc6413c6ced7073fe1bd4d3893ad39889bfe052d881eb20cce"
+      url "https://github.com/blacktop/ipsw/releases/download/v3.1.756/ipswd_3.1.756_macOS_x86_64.tar.gz"
+      sha256 "ec2b1220b0c072279a0368c320216e938ea1a22f6b2c6810382c3dc8789b37e9"
 
       define_method(:install) do
         bin.install "ipswd"
@@ -26,8 +26,8 @@ class Ipswd < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipswd_3.1.754_macOS_arm64.tar.gz"
-      sha256 "a1c70ed6f3460fb7a59905be5277b4c734d7228a4ea418c9998f545df956c5bd"
+      url "https://github.com/blacktop/ipsw/releases/download/v3.1.756/ipswd_3.1.756_macOS_arm64.tar.gz"
+      sha256 "97830a73a77b19c7671e458ac773e9c1ce1aac2e8dcb9f2e239c8ba797e59c88"
 
       define_method(:install) do
         bin.install "ipswd"
@@ -43,8 +43,8 @@ class Ipswd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipswd_3.1.754_linux_x86_64.tar.gz"
-      sha256 "aa9c9da3fcf7445e26a044042709b492dca61a746c5679615258fc1091671d0b"
+      url "https://github.com/blacktop/ipsw/releases/download/v3.1.756/ipswd_3.1.756_linux_x86_64.tar.gz"
+      sha256 "f6ffa65001b225645ef36060f9502f0f2b68e4bb279a80f282f641995da30d7c"
       define_method(:install) do
         bin.install "ipswd"
         prefix.install "LICENSE", "README.md", "config.example.yml"
@@ -56,8 +56,8 @@ class Ipswd < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipswd_3.1.754_linux_arm64.tar.gz"
-      sha256 "e9ae3932a6d7140f7f439b4f40f478fe8f65d4d9bf2e50e7db12718b1fd2ec93"
+      url "https://github.com/blacktop/ipsw/releases/download/v3.1.756/ipswd_3.1.756_linux_arm64.tar.gz"
+      sha256 "a89bd503718d5c6fcb24f6f4c62c2b62c93dc0994035569f4a4bb1402078dc95"
       define_method(:install) do
         bin.install "ipswd"
         prefix.install "LICENSE", "README.md", "config.example.yml"
