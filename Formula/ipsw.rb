@@ -5,7 +5,7 @@
 class Ipsw < Formula
   desc "iOS/macOS Research Swiss Army Knife"
   homepage "https://github.com/blacktop/ipsw"
-  version "3.1.758"
+  version "3.1.759"
   license "MIT"
 
   depends_on "bat" => :optional
@@ -15,8 +15,8 @@ class Ipsw < Formula
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/blacktop/ipsw/releases/download/v3.1.758/ipsw_3.1.758_macOS_x86_64_extras.tar.gz"
-    sha256 "21f8eff646f3a6003056d8338a94d1d567cf066449d774f51758953834787515"
+    url "https://github.com/blacktop/ipsw/releases/download/v3.1.759/ipsw_3.1.759_macOS_x86_64_extras.tar.gz"
+    sha256 "b0cdc1fb9ab14352a885faa859013882fbf07e9c0c7d61ec9eccb1ec5e086349"
 
     define_method(:install) do
       bin.install "ipsw"
@@ -30,8 +30,8 @@ class Ipsw < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/blacktop/ipsw/releases/download/v3.1.758/ipsw_3.1.758_macOS_arm64_extras.tar.gz"
-    sha256 "f72b28f75208f72a2771c089a4110998a860ef5facf62835eaac545cae3e98d9"
+    url "https://github.com/blacktop/ipsw/releases/download/v3.1.759/ipsw_3.1.759_macOS_arm64_extras.tar.gz"
+    sha256 "e76b354d99a2d2456dfb57e3f9ba4d377ecbf46c71801444957998816c0c15be"
 
     define_method(:install) do
       bin.install "ipsw"
