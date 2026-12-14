@@ -13,7 +13,7 @@ class Ipswd < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipswd_3.1.762_macOS_x86_64.tar.gz"
-      sha256 "78f703a552abc10a37e62ec2af6e85de6878725c1fd8fd985cbf1f5e132a7068"
+      sha256 "d20895a7c8d9be61ba5019588c19194a305df6b228127849fb383bf2edb14060"
 
       define_method(:install) do
         bin.install "ipswd"
@@ -27,7 +27,7 @@ class Ipswd < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipswd_3.1.762_macOS_arm64.tar.gz"
-      sha256 "7fe642902b13d430375426218b327266a7a3e5c36cd614d45a5ab9e76b96fd08"
+      sha256 "d3b18ef7e5a317032f33f2d6e33a7852195ead444ed85420a77528e1dd8507e5"
 
       define_method(:install) do
         bin.install "ipswd"
@@ -44,7 +44,7 @@ class Ipswd < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipswd_3.1.762_linux_x86_64.tar.gz"
-      sha256 "04811fe50f57f459da2570612ac6c46739288b424e45158497d1ad15032c213d"
+      sha256 "4c6e52c1bf14061343d74dcaf51efa565c06416bf17f5b7d0f72867de1aaa8ab"
       define_method(:install) do
         bin.install "ipswd"
         prefix.install "LICENSE", "README.md", "config.example.yml"
@@ -57,7 +57,7 @@ class Ipswd < Formula
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipswd_3.1.762_linux_arm64.tar.gz"
-      sha256 "4a4dc1a379740bb2898259960f80d4cb525c1addaf640ccabf893a4e1c8c70e6"
+      sha256 "a92e0b6ae8c8a42a8806ceec6316d1a69daec33af9e533b2a979406bb16be0fa"
       define_method(:install) do
         bin.install "ipswd"
         prefix.install "LICENSE", "README.md", "config.example.yml"
