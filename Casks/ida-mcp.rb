@@ -3,11 +3,11 @@ cask "ida-mcp" do
   arch arm: "arm64", intel: "x86_64"
   os macos: "Darwin", linux: "Linux"
 
-  version "9.5.0"
-  sha256 arm:          "4dfa2048b826575953445612769d2fe54976729c2dfb65da0a556e7f3cf82894",
-         intel:        "8e7a713eb9b3e0dc7c4e11664dcf47e82c517b9cbb9602bf4863c276bb291972",
-         arm64_linux:  "32c6ebf766cb586fbd908fca11c6a75fd0f5205222efc31bd09bef3d330cfd13",
-         x86_64_linux: "6154d62db208c7cc148c5f6cfb7b0ea2f667e5cbe90cb70a72e7c0fe4fccf035"
+  version "9.5.3"
+  sha256 arm:          "b415ae8d33f66a34d85d460259348d1357555187508d6d63a4840e2b8283ea67",
+         intel:        "225fc122c42ffddb111a136e53487ace285a002ef7b9f8a8ce55ca8e44831006",
+         arm64_linux:  "bf7e5140b0457859a441b0e3b20ee196c40fa6d2bd9999e5b2e8be30d6269b6f",
+         x86_64_linux: "7f9b32a67762d7e9f5e8f505fdafe74ae7d15684f81d9f8f5f26610c13567eef"
 
   url "https://github.com/blacktop/ida-mcp-rs/releases/download/v#{version}/ida-mcp_#{version}_#{os}_#{arch}.tar.gz"
   name "ida-mcp"
