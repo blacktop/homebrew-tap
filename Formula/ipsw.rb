@@ -16,7 +16,7 @@ class Ipsw < Formula
 
   if Hardware::CPU.intel?
     url "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipsw_3.1.762_macOS_x86_64_extras.tar.gz"
-    sha256 "38923c9679480f0a125ee8a5d3f7d8398a5d6fe4cedbdc114a696a4b6094d6ca"
+    sha256 "b9c6b4fa22222d981fcfaa58566e6a310d8adda63b4bb193264046380c8c128f"
 
     define_method(:install) do
       bin.install "ipsw"
@@ -31,7 +31,7 @@ class Ipsw < Formula
   end
   if Hardware::CPU.arm?
     url "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipsw_3.1.762_macOS_arm64_extras.tar.gz"
-    sha256 "9bd1fa4f494a40777799f01af1722c9599a06cc37ae295245e31d94f01fc783d"
+    sha256 "1f0539c0f62acbc566050c63a2949a1a74a40818750df37d4e04b3947a4cd018"
 
     define_method(:install) do
       bin.install "ipsw"
