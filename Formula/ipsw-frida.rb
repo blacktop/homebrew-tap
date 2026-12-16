@@ -5,7 +5,7 @@
 class IpswFrida < Formula
   desc "iOS/macOS Research Swiss Army Knife"
   homepage "https://github.com/blacktop/ipsw"
-  version "3.1.762"
+  version "3.1.763"
   license "MIT"
 
   depends_on "bat" => :optional
@@ -13,8 +13,8 @@ class IpswFrida < Formula
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipsw_3.1.762_macOS_x86_64_frida.tar.gz"
-    sha256 "817e6f48de966066d30b3eeb112a15f32c260b6c24167cce17d64baf95e4f9bb"
+    url "https://github.com/blacktop/ipsw/releases/download/v3.1.763/ipsw_3.1.763_macOS_x86_64_frida.tar.gz"
+    sha256 "7356b7fcbdca819d0742d5b9dd086a4a61e09826f681edc9d8fc946d67c5badb"
 
     define_method(:install) do
       bin.install "ipsw"
@@ -28,8 +28,8 @@ class IpswFrida < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipsw_3.1.762_macOS_arm64_frida.tar.gz"
-    sha256 "5155fab75a4b74adf72ba30dc6f7acd1fe40ffc74475e4b1226c35a4dc7c7d44"
+    url "https://github.com/blacktop/ipsw/releases/download/v3.1.763/ipsw_3.1.763_macOS_arm64_frida.tar.gz"
+    sha256 "61876ae5bd89c2cfad84926675b88862509b73d4d446b3e5167c7ef13138b8cf"
 
     define_method(:install) do
       bin.install "ipsw"
