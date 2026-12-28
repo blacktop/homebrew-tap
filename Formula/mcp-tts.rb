@@ -5,13 +5,13 @@
 class McpTts < Formula
   desc "mcp-tts"
   homepage "https://github.com/blacktop/mcp-tts"
-  version "0.1.55"
+  version "0.1.56"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/blacktop/mcp-tts/releases/download/v0.1.55/mcp-tts_0.1.55_macOS_x86_64.tar.gz"
-    sha256 "1273b0e8708a3891e3cbe5e7fc7d6e4eb015561c0654abad5bf22b2806eec200"
+    url "https://github.com/blacktop/mcp-tts/releases/download/v0.1.56/mcp-tts_0.1.56_macOS_x86_64.tar.gz"
+    sha256 "60a30dd24a8b16f7b2430273de787426cc6310a3113ba994854b40487820d926"
 
     define_method(:install) do
       bin.install "mcp-tts"
@@ -21,8 +21,8 @@ class McpTts < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/blacktop/mcp-tts/releases/download/v0.1.55/mcp-tts_0.1.55_macOS_arm64.tar.gz"
-    sha256 "53c9d597605bab6318f2ed49fc2cba46ebbadb92c6a02d81238f0666104544e4"
+    url "https://github.com/blacktop/mcp-tts/releases/download/v0.1.56/mcp-tts_0.1.56_macOS_arm64.tar.gz"
+    sha256 "113b0c07c71409cece34b4678eaa0e92fdf3abb8473a2361597d119333ea5a9e"
 
     define_method(:install) do
       bin.install "mcp-tts"
