@@ -5,11 +5,11 @@
 class Apfs < Formula
   desc "APFS parser written in pure Go"
   homepage "https://github.com/blacktop/go-apfs"
-  version "1.0.37"
+  version "1.0.38"
 
   on_macos do
-    url "https://github.com/blacktop/go-apfs/releases/download/v1.0.37/go-apfs_1.0.37_macOS_universal.tar.gz"
-    sha256 "cfc8e56132fbb38782a3ecf5030e00cfc482eea1521da3f0403ff01f79961b68"
+    url "https://github.com/blacktop/go-apfs/releases/download/v1.0.38/go-apfs_1.0.38_macOS_universal.tar.gz"
+    sha256 "4bad0dedf4146146dd1a4c0df53b62f4005a0c6c5567c05948a5ff2e99cc69aa"
 
     define_method(:install) do
       bin.install "apfs"
@@ -21,8 +21,8 @@ class Apfs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/blacktop/go-apfs/releases/download/v1.0.37/go-apfs_1.0.37_linux_x86_64.tar.gz"
-      sha256 "b2611237f03a285529833221e1a8d9e13c07b23652d76b9e7c942f2be74dedd1"
+      url "https://github.com/blacktop/go-apfs/releases/download/v1.0.38/go-apfs_1.0.38_linux_x86_64.tar.gz"
+      sha256 "bd27d795784ebdffcf075b7ac65785f962c4c4ae5879311175eb165e7be61b18"
       define_method(:install) do
         bin.install "apfs"
         bash_completion.install "completions/_bash" => "apfs"
@@ -31,8 +31,8 @@ class Apfs < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/blacktop/go-apfs/releases/download/v1.0.37/go-apfs_1.0.37_linux_arm64.tar.gz"
-      sha256 "40b2dac454a8a3f0fe844b2af0f736c06fbcea58a739bfe45e892a8070ac3ffe"
+      url "https://github.com/blacktop/go-apfs/releases/download/v1.0.38/go-apfs_1.0.38_linux_arm64.tar.gz"
+      sha256 "77cb123d5d4bd006256d2020eb5f050307bcd42551cc78e7b311074874ce0e04"
       define_method(:install) do
         bin.install "apfs"
         bash_completion.install "completions/_bash" => "apfs"
