@@ -5,15 +5,15 @@
 class Ipswd < Formula
   desc "ipsw - Daemon"
   homepage "https://github.com/blacktop/ipsw"
-  version "3.1.763"
+  version "3.1.764"
   license "MIT"
 
   depends_on "libusb" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/blacktop/ipsw/releases/download/v3.1.763/ipswd_3.1.763_macOS_x86_64.tar.gz"
-      sha256 "e9b0b6fbd599d2b1a905c92332139548344733affa9a3368d24a0ddb846664e7"
+      url "https://github.com/blacktop/ipsw/releases/download/v3.1.764/ipswd_3.1.764_macOS_x86_64.tar.gz"
+      sha256 "d53e6f9bc73f4fc2d73b4c561fc0b7cf3a5fb3338490c4fe3312cfe61f348482"
 
       define_method(:install) do
         bin.install "ipswd"
@@ -26,8 +26,8 @@ class Ipswd < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/blacktop/ipsw/releases/download/v3.1.763/ipswd_3.1.763_macOS_arm64.tar.gz"
-      sha256 "21560015cbb5d12d036e77373bf2cbf8c786ef2651852d527586ced4b96e6fb3"
+      url "https://github.com/blacktop/ipsw/releases/download/v3.1.764/ipswd_3.1.764_macOS_arm64.tar.gz"
+      sha256 "cb2f884729c6b27a451309aac7da70767c52dd78f99f616470b435f89d928491"
 
       define_method(:install) do
         bin.install "ipswd"
@@ -43,8 +43,8 @@ class Ipswd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/blacktop/ipsw/releases/download/v3.1.763/ipswd_3.1.763_linux_x86_64.tar.gz"
-      sha256 "c3ee5647d6da4a8a2a56357743ab2ebd398a8ae2f49f2479234194cb3f811bb2"
+      url "https://github.com/blacktop/ipsw/releases/download/v3.1.764/ipswd_3.1.764_linux_x86_64.tar.gz"
+      sha256 "41fed4b2f33b3ff1921c12a11f27ff4a1d72c3315959ca2b3e6f857d7d952241"
       define_method(:install) do
         bin.install "ipswd"
         prefix.install "LICENSE", "README.md", "config.example.yml"
@@ -56,8 +56,8 @@ class Ipswd < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/blacktop/ipsw/releases/download/v3.1.763/ipswd_3.1.763_linux_arm64.tar.gz"
-      sha256 "f77a3575c3b0d8245d301beb1e153fd9ed88c32cb7c5d7c716abe46ec97c3cd5"
+      url "https://github.com/blacktop/ipsw/releases/download/v3.1.764/ipswd_3.1.764_linux_arm64.tar.gz"
+      sha256 "1dd45e8e336fa67da19d7e489161d1a39e3a0f8321a798d2d9c27f142aacc9e0"
       define_method(:install) do
         bin.install "ipswd"
         prefix.install "LICENSE", "README.md", "config.example.yml"
@@ -71,7 +71,7 @@ class Ipswd < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       By default, ipswd runs on localhost (127.0.0.1), port 3993.
       If you would like to change these settings, you will have to
       edit the configuration file:
